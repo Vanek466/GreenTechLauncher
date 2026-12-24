@@ -5,9 +5,9 @@
 
     <application
         android:allowBackup="true"
-        android:label="GreenTech Launcher"
+        android:label="GreenTechLauncher"
         android:supportsRtl="true"
-        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+        android:theme="@android:style/Theme.Material.NoActionBar">
 
         <activity
             android:name=".MainActivity"
